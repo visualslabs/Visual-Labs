@@ -537,22 +537,22 @@ footer{border-top:1px solid var(--line);padding-block:48px}
     <div class="sec-head">
       <p class="label" style="margin-top:28px">Paquetes</p>
       <h2>Paquetes <em class="k">mensuales</em></h2>
-      <p>Elige según cuántos reels publicas a la semana. Precio fijo mensual, sin sorpresas.</p>
+      <p>Elige según cuántos videos necesitas al mes. Precio fijo mensual, sin sorpresas.</p>
     </div>
 
     <div class="picker">
-      <p class="q" id="pick-q">¿Cuántos reels publicas por semana?</p>
+      <p class="q" id="pick-q">¿Cuántos videos necesitas al mes?</p>
       <div class="seg" id="picker" role="group" aria-labelledby="pick-q">
         <span class="thumb" aria-hidden="true"></span>
-        <button type="button" aria-pressed="false" data-n="0">2 a 3 reels</button>
-        <button type="button" aria-pressed="true" data-n="1">5 reels</button>
-        <button type="button" aria-pressed="false" data-n="2">Todos los días</button>
+        <button type="button" aria-pressed="false" data-n="0">10 videos</button>
+        <button type="button" aria-pressed="true" data-n="1">20 videos</button>
+        <button type="button" aria-pressed="false" data-n="2">30 videos</button>
       </div>
     </div>
 
     <div class="plans">
       <article class="plan">
-        <div><h3>Arranque</h3><p class="desc">Para publicar entre 2 y 3 reels por semana con una edición limpia.</p></div>
+        <div><h3>Arranque</h3><p class="desc">Para publicar unos 2 o 3 videos por semana con una edición limpia.</p></div>
         <p class="price">$250<small>/ mes</small></p>
         <ul class="incl">
           <li><svg><use href="#i-check"/></svg>10 videos al mes</li>
@@ -565,7 +565,7 @@ footer{border-top:1px solid var(--line);padding-block:48px}
       </article>
       <article class="plan match">
         <span class="chip">Más elegido para empezar</span>
-        <div><h3>Crecimiento</h3><p class="desc">Para publicar 5 reels por semana con animaciones UI.</p></div>
+        <div><h3>Crecimiento</h3><p class="desc">Para publicar unos 5 videos por semana con animaciones UI.</p></div>
         <p class="price">$500<small>/ mes</small></p>
         <ul class="incl">
           <li><svg><use href="#i-check"/></svg>20 videos al mes</li>
@@ -578,7 +578,7 @@ footer{border-top:1px solid var(--line);padding-block:48px}
         <a class="btn primary" href="#piloto" data-plan="Crecimiento">Elegir Crecimiento</a>
       </article>
       <article class="plan">
-        <div><h3>Marca completa</h3><p class="desc">Para publicar 1 reel al día con identidad propia.</p></div>
+        <div><h3>Marca completa</h3><p class="desc">Para publicar 1 video al día con identidad propia.</p></div>
         <p class="price">$1.000<small>/ mes</small></p>
         <ul class="incl">
           <li><svg><use href="#i-check"/></svg>30 videos al mes</li>
@@ -771,7 +771,7 @@ footer{border-top:1px solid var(--line);padding-block:48px}
     bar.addEventListener('click',function(e){var r=bar.getBoundingClientRect();if(v.duration)v.currentTime=((e.clientX-r.left)/r.width)*v.duration;});
   });
 
-  /* Selector de paquetes según reels por semana */
+  /* Selector de paquetes según videos al mes */
   var picker=document.getElementById('picker'), plans=[].slice.call(document.querySelectorAll('.plan'));
   picker.querySelectorAll('button').forEach(function(b){
     b.addEventListener('click',function(){
